@@ -19,3 +19,6 @@ set_prop(platform_app, penguin_luminous_prop)
 
 # Obscura
 allow platform_app obscura_service:service_manager find;
+
+# Allow platform apps to read bluetooth LE audio properties
+get_prop(platform_app, bluetooth_lea_prop)

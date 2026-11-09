@@ -47,3 +47,6 @@ add_service(system_server, obscura_service);
 
 # Penguin flight recorder: unexpected restart notification
 get_prop(system_server, penguin_flightlog_prop)
+
+# Ignore attempts by system_server to read vendor_default_prop
+dontaudit system_server vendor_default_prop:file r_file_perms;
