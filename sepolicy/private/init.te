@@ -7,3 +7,5 @@ allow init sysfs_penguin_dload:file w_file_perms;
 # Copies the kernel's crash records (pstore) into the flight recorder's storage early in boot
 allow init penguin_flightlog_data_file:dir create_dir_perms;
 allow init penguin_flightlog_data_file:file create_file_perms;
+
+allow init debugfs_tracing_debug:dir mounton;
