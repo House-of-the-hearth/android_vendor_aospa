@@ -51,6 +51,7 @@ COMMON_LUNCH_CHOICES += \
     aospa_dodge-userdebug \
     aospa_dubai-userdebug \
     aospa_fogos-eng \
+    aospa_fogos-user \
     aospa_fogos-userdebug \
     aospa_fuxi-userdebug \
     aospa_ishtar-userdebug \

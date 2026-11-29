@@ -15,7 +15,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base_telephony.mk)
 # Inherit from the custom device configuration.
 $(call inherit-product, device/motorola/fogos/device.mk)
 
-# Enable blur support (PenguinOS Liquid Glass and window-level blurs)
+# Enable cross-window blur (paired with Kawase RenderEngine blur & app transition fixes)
 TARGET_USES_BLUR := true
 
 # Inherit from the AOSPA configuration.
@@ -28,6 +28,10 @@ PRODUCT_MODEL := moto g34 5G
 PRODUCT_NAME := aospa_fogos
 
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
+
+PRODUCT_BUILD_PROP_OVERRIDES += \
+    DeviceProduct=fogos \
+    SystemName=fogos
 
 # Boot animation resolution.
 TARGET_BOOT_ANIMATION_RES := 720
